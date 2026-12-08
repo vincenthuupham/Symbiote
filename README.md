@@ -16,6 +16,7 @@
 - Tailwind + ShadCN
 - Clerk Auth
 - Stripe (payment handling)
+- TypeScript & OpenAI API
 
 ## What I learned 🧠
 - I learned more about setting up routes and folder structures in Next.JS, while I have used Next before this was an experience that improved my skills
